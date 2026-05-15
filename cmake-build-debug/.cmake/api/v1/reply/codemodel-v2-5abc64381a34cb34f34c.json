@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.27"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Labb3",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Labb3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Labb3-Debug-118858a74f5543693c7c.json",
+					"name" : "Labb3",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Tredje \u00e5r/Term_2/Period_1/Programspr\u00e5lteori(DT096G)/Labb/Labb3/cmake-build-debug",
+		"source" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Tredje \u00e5r/Term_2/Period_1/Programspr\u00e5lteori(DT096G)/Labb/Labb3"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
